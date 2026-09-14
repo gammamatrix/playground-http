@@ -18,12 +18,10 @@
     ],
     "require": {
         "php": "^8.4",
-        "gammamatrix/playground": "*",
-        "illuminate/support": "^13.0"
+        "gammamatrix/playground": "*"
     },
     "require-dev": {
-        "gammamatrix/playground-test": "*",
-        "illuminate/testing": "^13.0"
+        "gammamatrix/playground-test": "*"
     },
     "minimum-stability": "dev",
     "prefer-stable": true,
