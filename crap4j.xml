@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <crap_result>
   <project/>
-  <timestamp>2026-06-08 15:42:46</timestamp>
+  <timestamp>2026-09-14 00:24:44</timestamp>
   <stats>
     <name>Method Crap Stats</name>
     <methodCount>56</methodCount>
@@ -257,8 +257,8 @@
       <package>Playground\Http\Requests\Concerns</package>
       <className>Playground\Http\Requests\Concerns\StoreFilter</className>
       <methodName>filterDateAsCarbon</methodName>
-      <methodSignature>filterDateAsCarbon($value, $locale): ?Illuminate\Support\Carbon</methodSignature>
-      <fullMethod>filterDateAsCarbon($value, $locale): ?Illuminate\Support\Carbon</fullMethod>
+      <methodSignature>filterDateAsCarbon($value, $locale): ?Carbon</methodSignature>
+      <fullMethod>filterDateAsCarbon($value, $locale): ?Carbon</fullMethod>
       <crap>2</crap>
       <complexity>2</complexity>
       <coverage>100</coverage>
