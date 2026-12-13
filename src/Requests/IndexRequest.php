@@ -94,6 +94,7 @@ class IndexRequest extends FormRequest implements Contracts\PaginationColumns, C
         $this->rules_filters_dates($rules);
         $this->rules_filters_ids($rules);
         $this->rules_filters_columns($rules);
+        $this->rules_sortable($rules);
     }
 
     /**
@@ -114,7 +115,7 @@ class IndexRequest extends FormRequest implements Contracts\PaginationColumns, C
 
         $this->prepareForValidationSort();
 
-        $this->prepareForValidationSort();
+        $this->prepareForValidationFlags();
     }
 
     /**

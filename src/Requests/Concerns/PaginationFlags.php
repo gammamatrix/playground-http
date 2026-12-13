@@ -61,4 +61,23 @@ trait PaginationFlags
             $rules[$rule_key] = $set_rules;
         }
     }
+
+    public function prepareForValidationFlags(): void
+    {
+        $filter = $this->input('filter');
+
+        if (! empty($filter) && is_array($filter)) {
+
+            foreach ($this->getPaginationFlags() as $column => $meta) {
+                if (empty($column) || ! is_string($column) || ! array_key_exists($column, $filter)) {
+                    continue;
+                }
+                $filter[$column] = filter_var($filter[$column], FILTER_VALIDATE_BOOLEAN);
+            }
+        }
+
+        $this->merge([
+            'filter' => $filter,
+        ]);
+    }
 }
