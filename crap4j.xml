@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <crap_result>
   <project/>
-  <timestamp>2026-09-14 00:24:44</timestamp>
+  <timestamp>2026-12-13 18:37:17</timestamp>
   <stats>
     <name>Method Crap Stats</name>
-    <methodCount>56</methodCount>
-    <crapMethodCount>7</crapMethodCount>
-    <crapLoad>108</crapLoad>
-    <totalCrap>1930.52</totalCrap>
-    <crapMethodPercent>12.5</crapMethodPercent>
+    <methodCount>57</methodCount>
+    <crapMethodCount>8</crapMethodCount>
+    <crapLoad>115</crapLoad>
+    <totalCrap>1986.52</totalCrap>
+    <crapMethodPercent>14.04</crapMethodPercent>
   </stats>
   <methods>
     <method>
@@ -87,6 +87,17 @@
       <complexity>8</complexity>
       <coverage>0</coverage>
       <crapLoad>8</crapLoad>
+    </method>
+    <method>
+      <package>Playground\Http\Requests\Concerns</package>
+      <className>Playground\Http\Requests\Concerns\PaginationFlags</className>
+      <methodName>prepareForValidationFlags</methodName>
+      <methodSignature>prepareForValidationFlags(): void</methodSignature>
+      <fullMethod>prepareForValidationFlags(): void</fullMethod>
+      <crap>56</crap>
+      <complexity>7</complexity>
+      <coverage>0</coverage>
+      <crapLoad>7</crapLoad>
     </method>
     <method>
       <package>Playground\Http\Requests\Concerns</package>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE coverage SYSTEM "http://cobertura.sourceforge.net/xml/coverage-04.dtd">
-<coverage line-rate="0.36721991701245" branch-rate="0" lines-covered="177" lines-valid="482" branches-covered="0" branches-valid="0" complexity="268" version="0.4" timestamp="1789345484">
+<coverage line-rate="0.35975609756098" branch-rate="0" lines-covered="177" lines-valid="492" branches-covered="0" branches-valid="0" complexity="275" version="0.4" timestamp="1797187037">
   <sources>
     <source>/app/src</source>
   </sources>
@@ -221,9 +221,9 @@
         </class>
       </classes>
     </package>
-    <package name="Requests/Concerns/PaginationFlags.php" line-rate="0" branch-rate="0" complexity="9">
+    <package name="Requests/Concerns/PaginationFlags.php" line-rate="0" branch-rate="0" complexity="16">
       <classes>
-        <class name="Playground\Http\Requests\Concerns\PaginationFlags" filename="Requests/Concerns/PaginationFlags.php" line-rate="0" branch-rate="0" complexity="9">
+        <class name="Playground\Http\Requests\Concerns\PaginationFlags" filename="Requests/Concerns/PaginationFlags.php" line-rate="0" branch-rate="0" complexity="16">
           <methods>
             <method name="getPaginationFlags" signature="" line-rate="0" branch-rate="0" complexity="1">
               <lines>
@@ -248,6 +248,19 @@
                 <line number="61" hits="0"/>
               </lines>
             </method>
+            <method name="prepareForValidationFlags" signature="" line-rate="0" branch-rate="0" complexity="7">
+              <lines>
+                <line number="67" hits="0"/>
+                <line number="69" hits="0"/>
+                <line number="71" hits="0"/>
+                <line number="72" hits="0"/>
+                <line number="73" hits="0"/>
+                <line number="75" hits="0"/>
+                <line number="79" hits="0"/>
+                <line number="80" hits="0"/>
+                <line number="81" hits="0"/>
+              </lines>
+            </method>
           </methods>
           <lines>
             <line number="30" hits="0"/>
@@ -265,6 +278,15 @@
             <line number="56" hits="0"/>
             <line number="59" hits="0"/>
             <line number="61" hits="0"/>
+            <line number="67" hits="0"/>
+            <line number="69" hits="0"/>
+            <line number="71" hits="0"/>
+            <line number="72" hits="0"/>
+            <line number="73" hits="0"/>
+            <line number="75" hits="0"/>
+            <line number="79" hits="0"/>
+            <line number="80" hits="0"/>
+            <line number="81" hits="0"/>
           </lines>
         </class>
       </classes>
@@ -1153,36 +1175,37 @@
                 <line number="94" hits="0"/>
                 <line number="95" hits="0"/>
                 <line number="96" hits="0"/>
+                <line number="97" hits="0"/>
               </lines>
             </method>
             <method name="prepareForValidation" signature="" line-rate="0" branch-rate="0" complexity="1">
               <lines>
-                <line number="111" hits="0"/>
-                <line number="113" hits="0"/>
-                <line number="115" hits="0"/>
-                <line number="117" hits="0"/>
+                <line number="112" hits="0"/>
+                <line number="114" hits="0"/>
+                <line number="116" hits="0"/>
+                <line number="118" hits="0"/>
               </lines>
             </method>
             <method name="passedValidation" signature="" line-rate="0" branch-rate="0" complexity="1">
               <lines>
-                <line number="128" hits="0"/>
+                <line number="129" hits="0"/>
               </lines>
             </method>
             <method name="prepareForValidationPagination" signature="" line-rate="0" branch-rate="0" complexity="4">
               <lines>
-                <line number="135" hits="0"/>
                 <line number="136" hits="0"/>
                 <line number="137" hits="0"/>
                 <line number="138" hits="0"/>
                 <line number="139" hits="0"/>
-                <line number="141" hits="0"/>
+                <line number="140" hits="0"/>
                 <line number="142" hits="0"/>
                 <line number="143" hits="0"/>
                 <line number="144" hits="0"/>
-                <line number="146" hits="0"/>
+                <line number="145" hits="0"/>
                 <line number="147" hits="0"/>
                 <line number="148" hits="0"/>
                 <line number="149" hits="0"/>
+                <line number="150" hits="0"/>
               </lines>
             </method>
           </methods>
@@ -1194,24 +1217,25 @@
             <line number="94" hits="0"/>
             <line number="95" hits="0"/>
             <line number="96" hits="0"/>
-            <line number="111" hits="0"/>
-            <line number="113" hits="0"/>
-            <line number="115" hits="0"/>
-            <line number="117" hits="0"/>
-            <line number="128" hits="0"/>
-            <line number="135" hits="0"/>
+            <line number="97" hits="0"/>
+            <line number="112" hits="0"/>
+            <line number="114" hits="0"/>
+            <line number="116" hits="0"/>
+            <line number="118" hits="0"/>
+            <line number="129" hits="0"/>
             <line number="136" hits="0"/>
             <line number="137" hits="0"/>
             <line number="138" hits="0"/>
             <line number="139" hits="0"/>
-            <line number="141" hits="0"/>
+            <line number="140" hits="0"/>
             <line number="142" hits="0"/>
             <line number="143" hits="0"/>
             <line number="144" hits="0"/>
-            <line number="146" hits="0"/>
+            <line number="145" hits="0"/>
             <line number="147" hits="0"/>
             <line number="148" hits="0"/>
             <line number="149" hits="0"/>
+            <line number="150" hits="0"/>
           </lines>
         </class>
       </classes>
